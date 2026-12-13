@@ -1,5 +1,9 @@
 # Lantern Bay — One Good Day
 
+[![make.fun · best-fishing-game-20261213-1200](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![rank](https://make.fun/badge/best-fishing-game-20261213-1200/creditosortiz950-cell/lantern-bay-one-good-day/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/creditosortiz950-cell/lantern-bay-one-good-day/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+
 A complete fishing game in one static page: cast at dawn, sell by
 lantern-light. Every day is worth exactly what you catch — and the bay
 keeps a few secrets for whoever fishes it at dusk.
